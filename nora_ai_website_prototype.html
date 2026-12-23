@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#07091d">
+<title>NORA AI — Your World, Your Assistant</title>
+<style>
+:root{--bg:#07091d;--panel:#101632;--blue:#4b8cff;--violet:#b14cff;--text:#f7f7ff;--muted:#aab4d4;--line:rgba(130,155,255,.23)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 70% 5%,#18245a 0,transparent 38%),radial-gradient(ellipse at 10% 40%,#24104b 0,transparent 30%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(7,9,29,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{font-size:1.5rem;font-weight:900;letter-spacing:-1px}.brand b{color:#bd68ff}.brand-mark{display:inline-grid;place-items:center;width:34px;height:34px;margin-right:8px;border-radius:11px;background:linear-gradient(135deg,#3e8bff,#b64cff);box-shadow:0 0 22px #7958ff88}
+.links{display:flex;gap:24px;color:#d6dcf5;font-size:.92rem}.navbtn,.btn{border:1px solid #805bff;background:linear-gradient(110deg,#256cff,#943dff);color:white;border-radius:999px;padding:11px 18px;font-weight:750;cursor:pointer;box-shadow:0 0 24px #6d4cff44}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:38px;padding:72px 0 56px;min-height:580px}.eyebrow{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:#c9d5ff;background:#111936;font-size:.83rem}.hero h1{font-size:clamp(3rem,7vw,5.8rem);line-height:.98;letter-spacing:-4px;margin:22px 0 14px}.grad{background:linear-gradient(90deg,#69a6ff,#c65aff);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:1.12rem;color:var(--muted);max-width:530px;line-height:1.7}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0}.btn.secondary{background:#121a39;border-color:#43558c;box-shadow:none}.tiny{font-size:.82rem;color:#8f9abc}
+.demo{position:relative;border:1px solid #5c6eff88;border-radius:28px;padding:24px;background:linear-gradient(145deg,#17285aee,#15102eee 70%);box-shadow:0 0 60px #4b4bff33,inset 0 0 35px #4e5bff16;overflow:hidden}.demo:before{content:"";position:absolute;width:230px;height:230px;border-radius:50%;background:#4d72ff33;filter:blur(50px);right:-80px;top:-80px}.orb{width:120px;height:120px;margin:4px auto 18px;border-radius:50%;display:grid;place-items:center;font-size:3rem;background:radial-gradient(circle at 35% 30%,#7ed2ff,#4355df 45%,#28145d 75%);border:2px solid #8ebcff;box-shadow:0 0 38px #5b75ff99}.demo h2{text-align:center;margin:0;font-size:1.55rem}.demo p{text-align:center;color:#c0c9e9;margin:8px 0 20px}.chat{min-height:115px;border:1px solid var(--line);border-radius:17px;background:#080d25aa;padding:14px;color:#e9edff;line-height:1.5}.chat small{display:block;color:#93a7ff;margin-bottom:5px}.microw{display:flex;gap:10px;margin-top:13px}.mic{flex:1;border:0;border-radius:14px;padding:14px;color:white;font-weight:800;background:linear-gradient(110deg,#287dff,#9c45ff);cursor:pointer}.mic.stop{background:#27345f}.status{font-size:.78rem;color:#aebbe7;margin-top:10px;text-align:center}
+.section{padding:54px 0}.section h2{font-size:2rem;letter-spacing:-1px;margin:0 0 10px}.sub{color:var(--muted);margin:0 0 26px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.feature{padding:21px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(145deg,#111a39cc,#0c1028cc)}.ico{font-size:1.7rem}.feature h3{margin:12px 0 7px}.feature p{margin:0;color:var(--muted);line-height:1.55;font-size:.92rem}
+.langs{display:flex;flex-wrap:wrap;gap:10px}.lang{padding:9px 13px;border:1px solid var(--line);border-radius:999px;background:#111a38;color:#dce4ff;font-size:.9rem}
+.cta{margin:30px 0 65px;padding:28px;border:1px solid #735cff88;border-radius:24px;background:linear-gradient(110deg,#15285a,#251345);display:flex;justify-content:space-between;align-items:center;gap:20px}.cta h2{margin:0 0 6px}.cta p{margin:0;color:#b8c4e8}
+footer{border-top:1px solid var(--line);padding:25px 0;color:#8e9abb;font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.links{display:none}.hero{grid-template-columns:1fr;padding:48px 0 30px;gap:25px}.hero h1{letter-spacing:-2px}.demo{max-width:520px;margin:auto;width:100%}.grid{grid-template-columns:1fr 1fr}.cta{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.grid{grid-template-columns:1fr}.navbtn{padding:9px 13px;font-size:.8rem}.hero{min-height:0}.section{padding:38px 0}.cta{padding:22px}}
+</style>
+</head>
+<body>
+<header><nav class="wrap"><a class="brand" href="#"><span class="brand-mark">N</span>NORA <b>AI</b></a><div class="links"><a href="#features">Features</a><a href="#languages">Languages</a><a href="#try">Try NORA</a></div><a class="navbtn" href="#try">Try Demo</a></nav></header>
+<main>
+<section class="hero wrap">
+<div><span class="eyebrow">✦ A new kind of personal assistant</span><h1>Your world.<br><span class="grad">Your assistant.</span></h1><p class="lead">Meet NORA AI — a friendly voice and chat assistant concept designed to help people ask, learn, translate and explore in one place.</p><div class="actions"><a class="btn" href="#try">🎙 Try voice demo</a><a class="btn secondary" href="#features">Explore features</a></div><div class="tiny">Talk · Ask · Explore · Do More</div></div>
+<div class="demo" id="try"><div class="orb">✦</div><h2>Hello, I'm NORA AI</h2><p>Your friendly assistant demo</p><div class="chat" id="reply"><small>NORA</small>Hi there! Tap the microphone and say hello. This preview uses your browser's speech features and sample replies.</div><div class="microw"><button class="mic" id="speak">🎙 Speak to NORA</button><button class="mic stop" id="say">🔊 Hear reply</button></div><div class="status" id="status">Demo mode · No account needed</div></div>
+</section>
+<section class="section wrap" id="features"><h2>One assistant. Many possibilities.</h2><p class="sub">A first look at what NORA AI aims to bring together.</p><div class="grid">
+<article class="feature"><div class="ico">🎙️</div><h3>Voice assistant</h3><p>Speak naturally and hear a spoken response in supported browsers.</p></article>
+<article class="feature"><div class="ico">💬</div><h3>AI chat</h3><p>Ask questions, get explanations and explore ideas in a simple chat experience.</p></article>
+<article class="feature"><div class="ico">🌐</div><h3>Language support</h3><p>A multilingual experience is part of the vision, with language coverage added as services are integrated.</p></article>
+<article class="feature"><div class="ico">🧭</div><h3>Everyday help</h3><p>Plan, learn, translate and find useful information.</p></article>
+<article class="feature"><div class="ico">⏰</div><h3>Reminders</h3><p>A future feature for reminders and personal routines, with permission.</p></article>
+<article class="feature"><div class="ico">📱</div><h3>Across devices</h3><p>Designed to grow from a mobile-friendly website into apps.</p></article>
+</div></section>
+<section class="section wrap" id="languages"><h2>Made for a connected world</h2><p class="sub">The goal is to support people in the languages they use every day.</p><div class="langs"><span class="lang">English</span><span class="lang">தமிழ்</span><span class="lang">සිංහල</span><span class="lang">हिन्दी</span><span class="lang">Español</span><span class="lang">Français</span><span class="lang">العربية</span><span class="lang">中文</span><span class="lang">日本語</span><span class="lang">Deutsch</span><span class="lang">+ More languages</span></div></section>
+<section class="wrap"><div class="cta"><div><h2>NORA AI — Smarter. Kinder. Always with you.</h2><p>This is the first website prototype. The full AI brain and live services come next.</p></div><a class="btn" href="#try">Try the demo ↑</a></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 NORA AI · Early concept</span><span>Built as a starter prototype</span></div></footer>
+<script>
+const reply=document.getElementById('reply'), statusEl=document.getElementById('status');
+const samples=[
+["hello","Hello! I'm NORA AI. How can I help you today?"],
+["hi","Hi there! Great to hear from you. What would you like to explore?"],
+["name","I'm NORA AI, your friendly assistant concept."],
+["தமிழ்","வணக்கம்! நான் NORA AI. உங்களுக்கு எப்படி உதவலாம்?"],
+["time","I can become your everyday assistant. Live time and connected services are not enabled in this demo."],
+["help","I can demonstrate voice input and spoken sample replies. A real AI service will be connected in the next development stage."]
+];
+let current="Hi there! I'm NORA AI. Tap the microphone and say hello.";
+function respond(text){
+ const t=text.toLowerCase(); let answer="Thanks for trying NORA AI! This is a starter demo, so my replies are sample responses for now.";
+ for(const [key,val] of samples){if(t.includes(key)){answer=val;break;}}
+ current=answer; reply.innerHTML='<small>YOU</small>'+escapeHtml(text)+'<br><br><small>NORA</small>'+escapeHtml(answer); statusEl.textContent="Sample response · AI service not connected yet";
+}
+function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+document.getElementById('say').onclick=()=>{if(!('speechSynthesis'in window)){statusEl.textContent="Speech playback is not supported in this browser.";return;}const u=new SpeechSynthesisUtterance(current);u.lang='en-US';speechSynthesis.cancel();speechSynthesis.speak(u);};
+document.getElementById('speak').onclick=()=>{
+ const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+ if(!SR){statusEl.textContent="Voice input isn't supported here. Try a supported browser, or use Hear reply.";return;}
+ const rec=new SR();rec.lang='en-US';rec.interimResults=false;rec.maxAlternatives=1;
+ statusEl.textContent="Listening… speak now";
+ rec.onresult=e=>respond(e.results[0][0].transcript);
+ rec.onerror=e=>statusEl.textContent="Couldn't hear that ("+e.error+"). Please try again.";
+ rec.onend=()=>{if(statusEl.textContent==="Listening… speak now")statusEl.textContent="No speech detected. Tap and try again.";};
+ rec.start();
+};
+</script>
+</body></html>
